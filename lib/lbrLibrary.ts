@@ -45,6 +45,17 @@ export const freeKnots: Knot[] = [
     ],
     videoUrl: "/videos/sliding-barrel-knot.mp4",
   },
+  {
+    slug: "chinese-ball-knot",
+    title: "Chinese Ball Knot",
+    summary: "A woven sphere, tied from a single length of rope.",
+    steps: [
+      "Placeholder step 1 — swap in the real instructions when ready.",
+      "Placeholder step 2 — swap in the real instructions when ready.",
+      "Placeholder step 3 — swap in the real instructions when ready.",
+    ],
+    videoUrl: "/videos/chinese-ball-knot.mp4",
+  },
 ];
 
 // Free, public somatic practices — a taste of the locked "Somatic Content" category,
