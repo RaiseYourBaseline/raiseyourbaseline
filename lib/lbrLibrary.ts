@@ -56,6 +56,17 @@ export const freeKnots: Knot[] = [
     ],
     videoUrl: "/videos/chinese-ball-knot.mp4",
   },
+  {
+    slug: "teardrop-knot",
+    title: "Teardrop Knot",
+    summary: "A single, quiet drop — tied to sit just right.",
+    steps: [
+      "Placeholder step 1 — swap in the real instructions when ready.",
+      "Placeholder step 2 — swap in the real instructions when ready.",
+      "Placeholder step 3 — swap in the real instructions when ready.",
+    ],
+    videoUrl: "/videos/teardrop-knot.mp4",
+  },
 ];
 
 // Free, public somatic practices — a taste of the locked "Somatic Content" category,
