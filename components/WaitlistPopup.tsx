@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import WaitlistForm, { type WaitlistHubspot } from "./WaitlistForm";
+import { LBR_OPEN_WAITLIST_EVENT } from "@/lib/lbrWaitlist";
 
 const DISMISS_KEY = "lbr_waitlist_dismissed";
 const DELAY_MS = 6000;
@@ -35,6 +36,18 @@ export default function WaitlistPopup({ hubspot }: { hubspot: WaitlistHubspot })
       window.removeEventListener("scroll", onScroll);
     };
   }, [dismissed]);
+
+  // Lets a deliberate click elsewhere on the site (e.g. a "join the waitlist"
+  // button) open this same popup on demand, bypassing the auto-trigger's
+  // dismissed check, which only governs the unprompted nag popup.
+  useEffect(() => {
+    function open() {
+      setDismissed(false);
+      setVisible(true);
+    }
+    window.addEventListener(LBR_OPEN_WAITLIST_EVENT, open);
+    return () => window.removeEventListener(LBR_OPEN_WAITLIST_EVENT, open);
+  }, []);
 
   function close() {
     setVisible(false);
