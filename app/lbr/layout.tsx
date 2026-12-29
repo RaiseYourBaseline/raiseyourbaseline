@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import WaitlistPopup from "@/components/WaitlistPopup";
 import QuickExit from "@/components/QuickExit";
+import LbrNav from "@/components/LbrNav";
 import type { WaitlistHubspot } from "@/components/WaitlistForm";
 
 export const metadata: Metadata = {
@@ -40,6 +41,7 @@ export default function LbrLayout({ children }: { children: React.ReactNode }) {
       <div className="absolute inset-0 bg-lbr-black/35" />
 
       <div className="relative z-10">
+        <LbrNav />
         {children}
 
         <footer className="border-t border-lbr-line px-6 py-10 text-center">
