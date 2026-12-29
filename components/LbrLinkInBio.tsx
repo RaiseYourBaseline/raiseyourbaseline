@@ -9,7 +9,7 @@ const cardClass =
 export default function LbrLinkInBio() {
   return (
     <div className="mx-auto mt-10 flex max-w-md flex-col gap-3 text-left">
-      <Link href="#library" className={cardClass}>
+      <Link href="/library" className={cardClass}>
         <span>
           <span className="block font-serif italic text-lg text-ryb-white">The Library</span>
           <span className="mt-1 block text-xs leading-snug text-lbr-silverMuted">
