@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { freeKnots, freeSomatic, lockedCategories } from "@/lib/lbrLibrary";
 import LbrLibraryGrid from "@/components/LbrLibraryGrid";
+import LbrLinkInBio from "@/components/LbrLinkInBio";
 
 export const metadata: Metadata = {
   title: "The Little Black Rope — Library",
@@ -24,7 +25,11 @@ export default function LbrLibraryHome() {
         somatic content, and notes &mdash; unlocks with the QR code on your rope.
       </p>
 
-      <LbrLibraryGrid freeKnots={freeKnots} freeSomatic={freeSomatic} lockedCategories={lockedCategories} />
+      <LbrLinkInBio />
+
+      <div id="library">
+        <LbrLibraryGrid freeKnots={freeKnots} freeSomatic={freeSomatic} lockedCategories={lockedCategories} />
+      </div>
 
       <Link
         href="/coaching"
