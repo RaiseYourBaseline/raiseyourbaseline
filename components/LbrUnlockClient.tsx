@@ -31,7 +31,7 @@ export default function LbrUnlockClient({ code }: { code?: string }) {
         <p className="font-serif italic text-2xl text-ryb-white">The library is yours.</p>
         <p className="mt-4 text-sm text-lbr-silver">Everything&rsquo;s unlocked on this device.</p>
         <Link
-          href="/"
+          href="/library"
           className="copper-shine mt-8 inline-block rounded-full px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-lbr-black transition-opacity hover:opacity-90"
         >
           Enter the library
@@ -45,7 +45,7 @@ export default function LbrUnlockClient({ code }: { code?: string }) {
       <p className="font-serif italic text-2xl text-ryb-white">That link doesn&rsquo;t look right.</p>
       <p className="mt-4 text-sm text-lbr-silver">Check the QR code on your rope and try again.</p>
       <Link
-        href="/"
+        href="/library"
         className="mt-8 inline-block text-[11px] uppercase tracking-[0.2em] text-lbr-silverMuted transition-colors hover:text-lbr-silver"
       >
         &larr; Back to the library

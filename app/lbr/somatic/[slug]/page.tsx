@@ -26,7 +26,7 @@ export default async function SomaticPage({ params }: { params: Promise<{ slug: 
   return (
     <div className="mx-auto max-w-xl px-6 py-20">
       <Link
-        href="/"
+        href="/library"
         className="text-[11px] uppercase tracking-[0.2em] text-lbr-silverMuted transition-colors hover:text-lbr-silver"
       >
         &larr; The Library
