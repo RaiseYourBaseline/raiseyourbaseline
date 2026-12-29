@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import WaitlistPopup from "@/components/WaitlistPopup";
+import QuickExit from "@/components/QuickExit";
 import type { WaitlistHubspot } from "@/components/WaitlistForm";
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ const hubspot: WaitlistHubspot = {
 export default function LbrLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="relative min-h-screen bg-lbr-black text-lbr-silver">
+      <QuickExit />
       {/* Same botanical photo as the main RYB site, recoloured toward chocolate/copper
           via CSS filter (no separate image asset) so the two sites share a visual
           language without looking like the same identity at a glance. Plain `fill`
