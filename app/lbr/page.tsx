@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { freeKnots, freeSomatic, lockedCategories } from "@/lib/lbrLibrary";
 import LbrLibraryGrid from "@/components/LbrLibraryGrid";
 
@@ -25,7 +26,14 @@ export default function LbrLibraryHome() {
 
       <LbrLibraryGrid freeKnots={freeKnots} freeSomatic={freeSomatic} lockedCategories={lockedCategories} />
 
-      <p className="mx-auto mt-16 max-w-sm text-xs leading-relaxed text-lbr-silverMuted">
+      <Link
+        href="/coaching"
+        className="mt-16 inline-block text-[11px] uppercase tracking-[0.2em] text-lbr-silver transition-colors hover:text-lbr-blush"
+      >
+        Personal Coaching &rarr;
+      </Link>
+
+      <p className="mx-auto mt-6 max-w-sm text-xs leading-relaxed text-lbr-silverMuted">
         Part of every rope supports women&rsquo;s shelters. Details at launch.
       </p>
     </div>
